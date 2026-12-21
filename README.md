@@ -6,9 +6,20 @@ B.Tech student at Atria University, Bengaluru. Previously a backend development 
 
 I build practical AI systems with a focus on dependable engineering: reproducible experiments, clear architecture, evidence-backed outputs and thoughtful user experiences.
 
-[Explore my portfolio repository](https://github.com/rajukumar-tech/raju-kumar-portfolio) · [Browse all projects](https://github.com/rajukumar-tech?tab=repositories)
+[Live portfolio](https://rajukumar-portfolio-swart.vercel.app) · [Portfolio source](https://github.com/rajukumar-tech/raju-kumar-portfolio) · [Browse all projects](https://github.com/rajukumar-tech?tab=repositories)
 
 ---
+
+## Try my work
+
+| Live experience | What to try | Fresh verification |
+| --- | --- | --- |
+| [BREAKCHAIN AI](https://breakchain-ai.vercel.app) | Analyze a fictional scam message and review explainable risk findings | [49 unit/integration + 30 evaluation checks passed](https://github.com/rajukumar-tech/BREAKCHAIN-AI/blob/main/TEST_RESULTS.md) |
+| [RoadSense Research Explorer](https://roadsense-raju-demo.vercel.app) | Compare recorded accuracy metrics and corruption severity (not live inference) | [5 dataset/results checks passed](https://github.com/rajukumar-tech/RoadSense-Robust-Traffic-Sign-Recognition/blob/main/TEST_RESULTS.md) |
+| [SignBridge](https://signbridge-raju-demo.vercel.app) | Explore the camera-based sign-teaching interface (camera recognition not independently verified) | [30 backend + 4 import tests passed](https://github.com/rajukumar-tech/signbridge/blob/main/TEST_RESULTS.md) |
+| [Developer portfolio](https://rajukumar-portfolio-swart.vercel.app) | Browse work and try offline chat | [5 chat tests and production build passed](https://github.com/rajukumar-tech/raju-kumar-portfolio/blob/main/TEST_RESULTS.md) |
+
+**Verification date: 21 December 2026.** Public demos and locally executed automated checks have different scopes. See individual reports for blocked or unverified checks. [NyayaSetu verification](https://github.com/rajukumar-tech/nyayasetu/blob/master/TEST_RESULTS.md) · [Samagama FAQ verification](https://github.com/rajukumar-tech/cs37/blob/main/TEST_RESULTS.md).
 
 ## Selected work
 
