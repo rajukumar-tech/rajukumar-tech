@@ -2,7 +2,7 @@
 
 **AI/ML Engineering · Full-Stack Development · Data Analytics**
 
-B.Tech student at Atria University, Bengaluru. Previously a backend development intern at IIT Ropar (Vicharanashala), working on a collaborative crowdsourced FAQ and retrieval-augmented generation system.
+B.Tech student at Atria University, Bengaluru. Completed a backend development internship at IIT Ropar (Vicharanashala) in 2026.
 
 I build practical AI systems with a focus on dependable engineering: reproducible experiments, clear architecture, evidence-backed outputs and thoughtful user experiences.
 
@@ -50,7 +50,7 @@ These are reported results from the team's GTSRB experiment, not production driv
 
 ## Experience
 
-**Backend development intern · IIT Ropar, Vicharanashala**  
+**Backend development intern · IIT Ropar, Vicharanashala (May–June 2026)**  
 Contributed to the Samagama FAQ and ViBe RAG collaborative project, connecting a question-answering workflow with backend services and a retrieval pipeline.
 
 **B.Tech · Atria University**  
