@@ -19,6 +19,8 @@ I build practical AI systems with a focus on dependable engineering: reproducibl
 | [SignBridge](https://signbridge-raju-demo.vercel.app) | Explore the camera-based sign-teaching interface (camera recognition not independently verified) | [30 backend + 4 import tests passed](https://github.com/rajukumar-tech/signbridge/blob/main/TEST_RESULTS.md) |
 | [Developer portfolio](https://rajukumar-portfolio-swart.vercel.app) | Browse work and try offline chat | [5 chat tests and production build passed](https://github.com/rajukumar-tech/raju-kumar-portfolio/blob/main/TEST_RESULTS.md) |
 
+**Automated GitHub Actions:** [BREAKCHAIN AI ✓](https://github.com/rajukumar-tech/BREAKCHAIN-AI/actions/runs/50853762559) · [RoadSense ✓](https://github.com/rajukumar-tech/RoadSense-Robust-Traffic-Sign-Recognition/actions/runs/50853748817) · [SignBridge ✓](https://github.com/rajukumar-tech/signbridge/actions/runs/50853737040) · [Portfolio ✓](https://github.com/rajukumar-tech/raju-kumar-portfolio/actions/runs/50853774295). All four initial hosted runs completed successfully.
+
 **Verification date: 21 December 2026.** Public demos and locally executed automated checks have different scopes. See individual reports for blocked or unverified checks. [NyayaSetu verification](https://github.com/rajukumar-tech/nyayasetu/blob/master/TEST_RESULTS.md) · [Samagama FAQ verification](https://github.com/rajukumar-tech/cs37/blob/main/TEST_RESULTS.md).
 
 ## Selected work
